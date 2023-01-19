@@ -1,6 +1,18 @@
 Welcome to the New_beginnings_2.0 wiki!
 
 
+# Connecting to the wifi
+1. Connect to the network: MSMC-green
+2. Login Info:
+    - For Android Phones:
+      - Use system certificates
+      - Domain: mountsinai.org
+      - Identity: _user email address_
+      - Password: _same password as email_
+    - For Macbooks:
+      - ID: `mssmcampus/login ID` - aka, the id that consists of part of your last name, first initial, then some number (ex. mulleb01)
+      - Password: _same password as email_
+
 
 # Room Bookings
 
